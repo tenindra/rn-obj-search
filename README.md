@@ -1,10 +1,6 @@
 # Hierarchical Object Search in Spatial Networks
 
-This repository contains a framework to evaluate the performance of the COL-Tree index for object search on spatial networks. The data structures were first presented in a research paper at ICAPS and subsequently extended for a journal paper (under review, arXiv pre-print below). The repository provides the experimental framework, implementation of competing algorithms, and scripts to reproduce all results in the papers. We have released it under the permissive MIT license. Please cite the papers if you use our code:
-
-Tenindra Abeywickrama, Muhammad Aamir Cheema, and Sabine Storandt. [Hierarchical Graph Traversal for Aggregate k Nearest Neighbors Search in Road Networks](https://doi.org/10.1609/icaps.v30i1.6639). In ICAPS 2020, 2-10.
-
-Tenindra Abeywickrama, Muhammad Aamir Cheema, and Sabine Storandt. [COL-Trees: Efficient Hierarchical Object Search in Spatial Networks](https://arxiv.org/abs/2601.22183). arXiv preprint arXiv:2601.22183 (2026).
+This repository contains a framework to evaluate the performance of the COL-Tree index for object search on spatial networks. The data structures were first presented in a [research paper](https://doi.org/10.1609/icaps.v30i1.6639) at ICAPS'20 and an [extended version](https://arxiv.org/abs/2601.22183) was later published in AIJ. The repository provides the experimental framework, implementation of competing algorithms, and scripts to reproduce all results in the papers. We have released it under the permissive MIT license. Please cite the papers if you use our code:
 
 ```
 @inproceedings{abey2020hierarchical,
@@ -13,8 +9,15 @@ Tenindra Abeywickrama, Muhammad Aamir Cheema, and Sabine Storandt. [COL-Trees: E
   booktitle = {Proceedings of the 30th International Conference on Automated Planning and Scheduling},
   year      = {2020},
   pages     = {2--10},
-  doi       = {10.1609/icaps.v30i1.6639},
-  url       = {https://doi.org/10.1609/icaps.v30i1.6639}
+  doi       = {10.1609/icaps.v30i1.6639}
+}
+@article{abey2026coltrees,
+  title     = {COL-Trees: Efficient Hierarchical Object Search in Spatial Networks},
+  author    = {Tenindra Abeywickrama and Muhammad Aamir Cheema and Sabine Storandt},
+  journal   = {Artificial Intelligence},
+  pages     = {104679},
+  year      = {2026},
+  doi       = {10.1016/j.artint.2026.104679}
 }
 ```
 
