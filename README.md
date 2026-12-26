@@ -11,6 +11,8 @@ This repository contains a framework to evaluate the performance of the COL-Tree
   pages     = {2--10},
   doi       = {10.1609/icaps.v30i1.6639}
 }
+```
+```
 @article{abey2026coltrees,
   title     = {COL-Trees: Efficient Hierarchical Object Search in Spatial Networks},
   author    = {Tenindra Abeywickrama and Muhammad Aamir Cheema and Sabine Storandt},
